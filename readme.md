@@ -1,56 +1,72 @@
-# tips for data analyst report
+# Tips for Data Analyst Report
 
-this repository contain a collection of tips and best practices for crating effective data analysis report. weather you`re a begginer or an experience analyst, these tips will help you communicate your findings clearly and effectively.
+This repository contains a collection of tips and best practices for creating effective data analysis reports. Whether you're a beginner or an experienced analyst, these tips will help you communicate your findings clearly and effectively.
 
-## step 1: installation by creating a python virtual environment
-to set up a python virtual environment for this project, follow these steps:
+## Data Analysis Outputs
+
+### Histograms
+![Histogram of Total Bill](images/histogram_total_bill.png)
+
+### Boxplots
+![Boxplot of Total Bill](images/boxplot_total_bill.png)
+
+### Bar Plots
+![Bar Plot of Total Bill by Day](images/barplot_total_bill_by_day.png)
+
+### Violin Plots
+![Violin Plot of Total Bill by Day](images/violinplot_total_bill_by_day.png)
+
+### Pairwise Scatter Plots
+![Pairwise Scatter Plots](images/pairwise_scatter_plots.png)
+
+### Correlation Heatmap
+![Correlation Heatmap](images/correlation_heatmap.png)
+
+## Step 1: Installation by Creating a Python Virtual Environment
+To set up a Python virtual environment for this project, follow these steps:
 
 ```bash
-# create a virtual environment
+# Create a virtual environment
 python -m venv env
-# activate the virtual environment in windows using gitbash
+# Activate the virtual environment in Windows using Git Bash
 source ./env/Scripts/activate  # on Windows
 
-create a requirements.txt file and add libraries
-
-# create a requirements.txt file and add the following libraries:
+# Create a requirements.txt file and add the following libraries:
 pandas
 numpy
 matplotlib
 seaborn
-# install required packages
+# Install required packages
 pip install -r requirements.txt
 
-or you can install packages one by one using pip:
-
-```bash
+# Or you can install packages one by one using pip:
 pip install pandas numpy matplotlib seaborn
-pip install ipykernel  openpyxl
+pip install ipykernel openpyxl
+```
 
+## Step 2: Create a Jupyter Notebook
 
-## step 2: create a jupyter notebook
-
-to create a jupyter notebook, follow these steps:
+To create a Jupyter notebook, follow these steps:
 
 ```bash
-#create a ipynb file
-mkdir scripts # create a directory named scripts
-cd scripts # navigate into the scripts directory
-touch 01_data_analysis.ipynb # create a jupyter notebook file
+# Create a directory named scripts
+mkdir scripts 
+# Navigate into the scripts directory
+cd scripts 
+# Create a Jupyter notebook file
+touch 01_data_analysis.ipynb 
 ```
 
-### 2.1: use of the github copilot for data analysis report
-here is the prompt no. 1:
+### 2.1: Use of the GitHub Copilot for Data Analysis Report
+Here is the prompt no. 1:
 
->1` i have df in this notebook, which is tips data. Act as a data analyst, and write the code using python libraries which is  pandas, numpy, seaborn, matplotlib and plotly, to do the basic data analytics task:
-1. data composition report
-2. data distribution report
-3. data comparison report
-4. data relationship report
+>1` I have df in this notebook, which is tips data. Act as a data analyst, and write the code using Python libraries which is  pandas, numpy, seaborn, matplotlib and plotly, to do the basic data analytics task:
+1. Data composition report
+2. Data distribution report
+3. Data comparison report
+4. Data relationship report
 
->if you need to do the  statistics please install stats models and scipy libraries using code cells in jupyter notebook.
+>If you need to do the  statistics please install stats models and scipy libraries using code cells in Jupyter notebook.
 
->if you want to create plot and whenever you do that, please interpret the results as i would like to submit that in a report form
+>If you want to create plot and whenever you do that, please interpret the results as i would like to submit that in a report form
 lets see what you have got, i am really looking forward to your code without bugs and best possible plots.
-
-```

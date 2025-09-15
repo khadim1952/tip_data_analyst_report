@@ -1,9 +1,6 @@
 pandas
 numpy
-seaborn
 matplotlib
-plotly
-openpyxl
-ipykernel
+seaborn
 scipy
 statsmodels
